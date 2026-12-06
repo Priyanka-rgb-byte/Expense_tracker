@@ -1,0 +1,22 @@
+[
+    {
+        "name": "yeno ondu",
+        "category": "Food",
+        "amount": 500.0
+    },
+    {
+        "name": "innondu",
+        "category": "Travel",
+        "amount": 1000.0
+    },
+    {
+        "name": "clothes",
+        "category": "Shopping",
+        "amount": 10000.0
+    },
+    {
+        "name": "skin care",
+        "category": "basic esssentials",
+        "amount": 2000.0
+    }
+]
